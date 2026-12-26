@@ -1,0 +1,322 @@
+/* ============================================================
+   BIGBANG SEO - Admin Stylesheet
+   ============================================================ */
+
+/* ---- Layout ---- */
+#seo-suite-wrapper {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #333;
+}
+
+.seo-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e8e8e8;
+}
+.seo-page-header h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+.seo-header-actions { display: flex; gap: 8px; }
+
+/* ---- Panels ---- */
+.seo-panel {
+    background: #fff;
+    border: 1px solid #dde1e7;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.05);
+    overflow: hidden;
+}
+.seo-panel-header {
+    background: #f7f8fa;
+    border-bottom: 1px solid #dde1e7;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.seo-panel-header h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+.seo-panel-body { padding: 16px; }
+
+/* ---- Stat Cards ---- */
+.seo-stat-card {
+    position: relative;
+    border-radius: 6px;
+    padding: 16px;
+    color: #fff;
+    margin-bottom: 15px;
+    overflow: hidden;
+    min-height: 80px;
+}
+.seo-stat-card .stat-number { font-size: 32px; font-weight: 700; line-height: 1; }
+.seo-stat-card .stat-label  { font-size: 12px; opacity: .85; margin-top: 4px; }
+.seo-stat-card .stat-icon   { position: absolute; right: 12px; top: 12px; font-size: 28px; opacity: .25; }
+.stat-blue   { background: linear-gradient(135deg, #3498db, #2980b9); }
+.stat-green  { background: linear-gradient(135deg, #27ae60, #1e8449); }
+.stat-orange { background: linear-gradient(135deg, #f39c12, #d68910); }
+.stat-red    { background: linear-gradient(135deg, #e74c3c, #c0392b); }
+.stat-purple { background: linear-gradient(135deg, #8e44ad, #7d3c98); }
+
+/* ---- SEO Score ---- */
+.seo-score-widget { text-align: center; padding: 10px; }
+.seo-score-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 6px solid;
+    margin: 0 auto 8px;
+    flex-direction: row;
+}
+.score-good   { border-color: #27ae60; color: #27ae60; }
+.score-medium { border-color: #f39c12; color: #f39c12; }
+.score-poor   { border-color: #e74c3c; color: #e74c3c; }
+.score-number { font-size: 28px; font-weight: 700; }
+.score-label  { font-size: 12px; }
+.score-title  { font-size: 13px; color: #666; font-weight: 600; }
+
+/* ---- SERP Preview ---- */
+.seo-serp-preview-box {
+    background: #fff;
+    border: 1px solid #dde1e7;
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 20px;
+    border-left: 4px solid #4285f4;
+}
+.serp-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    color: #999;
+    margin-bottom: 10px;
+}
+.serp-title {
+    font-size: 18px;
+    color: #1a0dab;
+    font-weight: 400;
+    margin-bottom: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 600px;
+    cursor: pointer;
+}
+.serp-title:hover { text-decoration: underline; }
+.serp-url   { font-size: 13px; color: #006621; margin-bottom: 4px; }
+.serp-desc  { font-size: 13px; color: #545454; line-height: 1.5; max-width: 600px; }
+
+/* ---- Character Counter ---- */
+.seo-char-counter { float: right; font-size: 12px; color: #999; font-weight: normal; }
+.seo-char-bar {
+    height: 3px;
+    background: #f0f0f0;
+    border-radius: 2px;
+    margin-top: 4px;
+    overflow: hidden;
+}
+.seo-char-fill {
+    height: 100%;
+    background: #27ae60;
+    border-radius: 2px;
+    transition: width .3s, background .3s;
+}
+
+/* ---- Slug status ---- */
+.seo-slug-status { margin-left: 8px; font-size: 12px; }
+
+/* ---- Table ---- */
+.seo-table { margin-bottom: 0; }
+.seo-table thead th { background: #f7f8fa; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .4px; color: #666; border-bottom: 2px solid #dde1e7; }
+.seo-table tbody tr:hover { background: #f9fafb; }
+.seo-slug { font-size: 12px; color: #555; word-break: break-all; }
+.seo-meta-title { font-size: 13px; }
+
+/* ---- Filter form ---- */
+.seo-filter-form { margin-bottom: 15px; }
+
+/* ---- Bulk bar ---- */
+.seo-bulk-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f7f8fa;
+    border: 1px solid #dde1e7;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+}
+.seo-bulk-select { width: 180px !important; display: inline-block !important; }
+
+/* ---- Pagination ---- */
+.seo-pagination { margin-top: 15px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+
+/* ---- Checkboxes ---- */
+.seo-checkbox { display: flex; align-items: flex-start; gap: 8px; cursor: pointer; margin-bottom: 10px; }
+.seo-checkbox-label { display: flex; flex-direction: column; }
+.seo-checkbox-label strong { font-size: 13px; }
+.seo-checkbox-label small  { font-size: 11px; color: #888; }
+.seo-checkbox-group { display: flex; flex-direction: column; }
+
+/* ---- Code fields ---- */
+.seo-code-field {
+    font-family: 'SFMono-Regular', Consolas, monospace;
+    font-size: 12px;
+    background: #1e1e2e;
+    color: #cdd6f4;
+    border-color: #444;
+    resize: vertical;
+}
+.seo-code-field:focus { border-color: #7f849c; box-shadow: 0 0 0 2px rgba(137,180,250,.2); }
+.seo-code-preview { background: #1e1e2e; color: #cdd6f4; font-size: 12px; padding: 12px; border-radius: 4px; border: 1px solid #444; }
+
+/* ---- Status list ---- */
+.seo-status-list { list-style: none; padding: 0; margin: 0; }
+.seo-status-list li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.seo-status-list li:last-child { border-bottom: none; }
+
+/* ---- Issue items ---- */
+.seo-issue-row { padding: 8px 12px; margin-bottom: 6px; font-size: 13px; }
+.seo-issue-row .btn { margin-top: -2px; }
+.seo-issue-mini {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+.issue-good { background: #eafaf1; color: #27ae60; border: 1px solid #a9dfbf; }
+.issue-bad  { background: #fdedec; color: #e74c3c; border: 1px solid #f5b7b1; }
+.issue-warn { background: #fef9e7; color: #f39c12; border: 1px solid #f9e79f; }
+
+.seo-no-issues { text-align: center; padding: 20px; color: #27ae60; }
+.seo-no-issues p { margin: 8px 0 0; font-size: 14px; }
+
+/* ---- Quick actions ---- */
+.seo-quick-actions { display: flex; flex-direction: column; gap: 6px; }
+
+/* ---- Score row ---- */
+.seo-score-row { margin-bottom: 20px; }
+
+/* ---- Dashboard modal ---- */
+.seo-modal {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,.5); z-index: 9999;
+    display: flex; align-items: center; justify-content: center;
+}
+.seo-modal-inner {
+    background: #fff; border-radius: 8px; padding: 24px;
+    min-width: 400px; max-width: 600px;
+}
+
+/* ---- Robots ref ---- */
+.seo-ref-list { margin: 0; padding: 0; list-style: none; }
+.seo-ref-list li { padding: 4px 0; font-size: 12px; border-bottom: 1px solid #f5f5f5; }
+.seo-ref-list li code { font-size: 11px; }
+.seo-snippet-btns { display: flex; flex-direction: column; gap: 5px; }
+.seo-backup-preview { font-size: 11px; max-height: 150px; overflow-y: auto; background: #f7f8fa; border: 1px solid #e0e0e0; padding: 8px; border-radius: 4px; }
+
+/* ---- Feature toggles ---- */
+.seo-feature-toggle { margin-bottom: 12px; }
+.seo-toggle-label { display: flex; align-items: center; justify-content: space-between; cursor: pointer; padding: 10px; border: 1px solid #e8e8e8; border-radius: 6px; background: #fafafa; }
+.seo-toggle-label:hover { background: #f0f0f0; }
+.seo-toggle-info { display: flex; flex-direction: column; }
+.seo-toggle-info strong { font-size: 13px; }
+.seo-toggle-info small { font-size: 11px; color: #888; }
+.seo-toggle-input { display: none; }
+.seo-toggle-switch {
+    width: 44px; height: 24px; background: #ccc; border-radius: 12px; position: relative;
+    transition: background .3s; flex-shrink: 0;
+}
+.seo-toggle-switch::after {
+    content: ''; position: absolute; width: 18px; height: 18px;
+    background: #fff; border-radius: 50%; top: 3px; left: 3px;
+    transition: left .3s; box-shadow: 0 1px 3px rgba(0,0,0,.2);
+}
+.seo-toggle-input:checked + .seo-toggle-switch { background: #27ae60; }
+.seo-toggle-input:checked + .seo-toggle-switch::after { left: 23px; }
+
+/* ---- Note list ---- */
+.seo-note-list { list-style: none; padding: 0; margin: 0; }
+.seo-note-list li { padding: 4px 0; font-size: 12px; }
+
+
+/* ---- mb helpers ---- */
+.mb-1 { margin-bottom: 6px; }
+.mb-2 { margin-bottom: 12px; }
+.mt-2 { margin-top: 12px; }
+
+/* ---- Audit stats ---- */
+.seo-audit-stats { margin-bottom: 20px; }
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+    .seo-page-header { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .seo-bulk-bar    { flex-wrap: wrap; }
+    .seo-stat-card   { margin-bottom: 10px; }
+    .serp-title, .serp-desc { max-width: 100%; }
+}
+
+/* ---- Dark mode compatibility ---- */
+@media (prefers-color-scheme: dark) {
+    .seo-panel            { background: #1e1e2e; border-color: #45475a; color: #cdd6f4; }
+    .seo-panel-header     { background: #181825; border-color: #45475a; }
+    .seo-panel-header h3  { color: #cdd6f4; }
+    .seo-page-header      { border-color: #45475a; }
+    .seo-page-header h2   { color: #cdd6f4; }
+    .seo-table thead th   { background: #181825; color: #a6adc8; }
+    .seo-serp-preview-box { background: #1e1e2e; border-color: #45475a; }
+    .seo-filter-form input, .seo-filter-form select { background: #1e1e2e; color: #cdd6f4; border-color: #45475a; }
+}
+
+/* ---- Full URL display (Issue #5) ---- */
+.seo-full-url { text-decoration: none; color: inherit; }
+.seo-full-url code { font-size: 11px; word-break: break-all; }
+.seo-full-url:hover code { background: #e8f4fd; }
+
+.seo-full-url-preview {
+    margin-top: 6px;
+    padding: 6px 10px;
+    background: #f0f7ff;
+    border: 1px solid #b8d4f0;
+    border-radius: 4px;
+    font-size: 12px;
+    word-break: break-all;
+}
+.seo-url-preview-link { color: #1a0dab; text-decoration: none; }
+.seo-url-preview-link:hover { text-decoration: underline; }
+
+/* ---- Sitemap categories (Issue #1) ---- */
+.seo-sitemap-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 4px 0;
+}
+.seo-sitemap-category-badge .label {
+    font-size: 13px;
+    padding: 6px 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+.seo-sitemap-url { font-size: 12px; word-break: break-all; }
+.seo-sitemap-url .fa-xs { font-size: 9px; margin-left: 3px; }
+
+/* ---- Badge colors ---- */
+.badge-success { background-color: #27ae60; }
